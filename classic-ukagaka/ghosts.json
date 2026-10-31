@@ -976,6 +976,92 @@
           "notes": "Contemporary directory lists β among the ghosts distributed by Ryo-ma's site."
         }
       ]
+    },
+    {
+      "slug": "suzuri-and-maguni",
+      "name": "Suzuri and Maguni",
+      "japanese_name": "涼璃とまぐに",
+      "aliases": ["涼璃", "すずり", "Maguni", "まぐに"],
+      "author": "ドモン",
+      "author_romaji": "Domon",
+      "artist": "kaji (かじ)",
+      "companion": "Maguni (まぐに)",
+      "first_release": "by 2002-01-26",
+      "last_known_release": "",
+      "language": ["ja"],
+      "status": "archived",
+      "original_url": "http://kasokeku.cool.ne.jp/",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20051215114300/http://kasokeku.cool.ne.jp/",
+      "download_status": "creator-distributed 1.45.xβ package preserved by the Wayback Machine; its readme prohibits redistribution without permission, so the index does not mirror it",
+      "shiori": "",
+      "technical_context": "The exact first release date is unknown. Contemporary review comments establish circulation by 2002-01-26. The archived creator-distributed 1.45.xβ package is dated 2003-03-19 and credits kaji (かじ) for the master shell. Its readme prohibits redistribution without permission. The archived creator site includes an official Suzuri illustration.",
+      "description": "A gentle ghost pairing Suzuri, a devoted and absent-minded maid, with Maguni, a gruff penguin-like companion. Their light daily conversations conceal a science-fiction story about virtual-unit programs fighting Worms.",
+      "image": {
+        "path": "/assets/ghosts/suzuri-and-maguni/suzuri-lsv.jpg",
+        "alt": "Official line-art illustration of Suzuri in a dress with mechanical attachments and a USB cable",
+        "source_url": "https://web.archive.org/web/20070730230901id_/http://kasokeku.cool.ne.jp/img/suzuri_lsv.jpg",
+        "credit": "Creator-site illustration titled Suzuri - 1st, used as the background image on the archived Kasokeku Katari homepage"
+      },
+      "download": {
+        "heading": "Archived original package",
+        "url": "https://web.archive.org/web/20060206140417id_/http://kasokeku.cool.ne.jp:80/download2/1st-innerport.nar",
+        "filename": "1st-innerport.nar",
+        "bytes": 2757206,
+        "sha256": "A3FF2B31846FB5CCCA2ACCD2F2FF90AB546B9C6C6C250EAADFBE008BB3C808B7",
+        "notes": "The creator's 2003-03-19 readme says redistribution requires prior permission. This button links to the Wayback Machine copy; the index does not mirror the package. It contains legacy executable components and requires Ukagaka-compatible baseware."
+      },
+      "sources": [
+        {
+          "url": "https://ghostreview.sakura.ne.jp/main.php?comment=all&id=95",
+          "title": "Suzuri and Maguni - Ghost Review archive",
+          "type": "contemporary_review_archive",
+          "archived": true,
+          "notes": "The preserved review discussion includes dated comments beginning 2002-01-26, establishing that the ghost was in circulation by that date. Later entries document continued distribution and use."
+        },
+        {
+          "url": "https://web.archive.org/web/20051215114300/http://kasokeku.cool.ne.jp/",
+          "title": "Kasokeku Katari - archived creator homepage",
+          "type": "archived_original",
+          "archived": true,
+          "notes": "The creator's 2005 homepage links the 1st-innerport.nar and EXE downloads. The preserved NAR's included readme identifies version 1.45.xβ, package date 2003-03-19, creators Domon and kaji (かじ), and states that redistribution requires prior permission."
+        },
+        {
+          "url": "https://web.archive.org/web/20060206140417id_/http://kasokeku.cool.ne.jp:80/download2/1st-innerport.nar",
+          "title": "1st-innerport.nar - archived creator distribution package",
+          "type": "archived_original_package",
+          "archived": true,
+          "notes": "The package readme identifies version 1.45.xβ and the 2003-03-19 package date, credits Domon and kaji (かじ), and prohibits redistribution without prior permission. The index links to the Wayback copy and does not mirror it."
+        },
+        {
+          "url": "https://web.archive.org/web/20070730230901id_/http://kasokeku.cool.ne.jp/img/suzuri_lsv.jpg",
+          "title": "Suzuri - 1st - creator-site illustration",
+          "type": "archived_original_artwork",
+          "archived": true,
+          "notes": "Original illustration from the creator's site, used as the homepage background and preserved by the Wayback Machine on 2007-07-30. The archived NAR separately identifies kaji (かじ) as the master shell artist."
+        },
+        {
+          "url": "https://tuguna.info/2002/06/26notes-26/",
+          "title": "2002/06/26 Ukagaka ghost review, part 3",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Ranks Suzuri and Maguni third in a personal top 30, describes their characters and story premise, and credits developer Domon and artist kaji."
+        },
+        {
+          "url": "https://sake-manga.hatenablog.com/entry/20060209/p3",
+          "title": "Yoru-hime - Sake Shuto Kōjōki",
+          "type": "contemporary_mention",
+          "archived": false,
+          "notes": "A 2006 personal account identifies Suzuri as a ghost from Domon's Kasokeku Katari site and mentions its encouragement interaction."
+        },
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/link.html",
+          "title": "Ukagaka links",
+          "type": "historical_directory",
+          "archived": false,
+          "notes": "The directory links Domon's Kasokeku Katari site and identifies 1st-innerport as the name associated with Suzuri and Maguni."
+        }
+      ]
     }
   ]
 }
