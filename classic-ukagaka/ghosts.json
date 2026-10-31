@@ -1062,6 +1062,81 @@
           "notes": "The directory links Domon's Kasokeku Katari site and identifies 1st-innerport as the name associated with Suzuri and Maguni."
         }
       ]
+    },
+    {
+      "slug": "mimi-and-damian",
+      "name": "Mimi and Damian-sama",
+      "japanese_name": "美耳＆ダミアン様",
+      "aliases": [
+        "美耳",
+        "Damian-sama",
+        "ダミアン様"
+      ],
+      "author": "くーぴー２",
+      "author_romaji": "",
+      "artist": "くーぴー２",
+      "companion": "Damian-sama (ダミアン様)",
+      "first_release": "by 2002-06-26",
+      "last_known_release": "",
+      "language": [
+        "ja"
+      ],
+      "status": "unavailable",
+      "original_url": "http://www.pink.ne.jp/~cp2/",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20020824010955/http://www.pink.ne.jp/~cp2/_ukgk.html",
+      "download_status": "The archived creator page lists Mimi v2.60 (.nar), dated 2002-08-23, at an external host. The package URL is currently unreachable; no archived package or redistribution terms were found, so the index does not mirror it.",
+      "shiori": "",
+      "technical_context": "A contemporary review dated 2002-06-26 establishes that the ghost was already in circulation by that date and credits くーぴー２ as developer and artist. The creator page lists a Mimi v2.60 NAR dated 2002-08-23. The archive page shows Mimi with Damian-sama and links to a larger shell image, but only the smaller preview image survives in the Wayback capture checked.",
+      "description": "Mimi, an innocent young girl, and Damian-sama, a rabbit who is secretly a powerful ruler of the demon world, star in a slapstick comedy. Their backstory begins when he buys her roasted corn and she promises to marry him.",
+      "image_pair": {
+        "paths": [
+          {
+            "path": "/assets/ghosts/mimi-and-damian/surface.gif",
+            "alt": "Creator-site shell preview of Mimi, a pink-haired girl in a frilled dress with long rabbit ears, beside the small rabbit Damian-sama"
+          }
+        ],
+        "chroma_key": "#00ff00",
+        "source_url": "https://web.archive.org/web/20031111130742id_/http://www.pink.ne.jp/~cp2/ukgk/surface.gif",
+        "credit": "Creator-site shell preview of Mimi and Damian-sama from pink revolution, captured 2003-11-11; solid green transparency-key background hidden for display"
+      },
+      "sources": [
+        {
+          "url": "https://tuguna.info/2002/06/26notes-26/",
+          "title": "2002/06/26 Ukagaka ghost review, part 3",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Ranks Mimi and Damian-sama sixth in a personal top 10, describes the pair as a slapstick comedy featuring a pure-hearted child and a rabbit who is a demon-world authority, and lists くーぴー２ in the developer/artist credit field."
+        },
+        {
+          "url": "https://web.archive.org/web/20020824010955/http://www.pink.ne.jp/~cp2/_ukgk.html",
+          "title": "Mimi v2.60 - archived creator download page",
+          "type": "archived_original",
+          "archived": true,
+          "notes": "The creator page lists 美耳v2.60 dated 2002-08-23 and links to 333-2.60.nar at an external Plala host. It includes a shell preview and character backstory. The package itself was not captured in the Wayback Machine."
+        },
+        {
+          "url": "https://web.archive.org/web/20021003065141/http://www.pink.ne.jp/~cp2/ukgk/index.htm",
+          "title": "Archived beginner guide to Ukagaka and Mimi",
+          "type": "archived_original",
+          "archived": true,
+          "notes": "Creator-written setup guide titled as a beginner guide; it calls the ghost 美耳＆ダミアン様 and illustrates first installation and interaction."
+        },
+        {
+          "url": "https://web.archive.org/web/20031111130742id_/http://www.pink.ne.jp/~cp2/ukgk/surface.gif",
+          "title": "Mimi and Damian-sama shell preview",
+          "type": "archived_original_artwork",
+          "archived": true,
+          "notes": "Small shell preview image from the creator site. The 2002 creator page links to a larger image, but no capture of that larger file was found. The original preview uses bright green as a transparency key."
+        },
+        {
+          "url": "https://tuguna.info/2003/11/10notes/",
+          "title": "2003/11/10 Ukagaka Sports Festival coverage",
+          "type": "contemporary_report",
+          "archived": false,
+          "notes": "Describes Mimi and Damian-sama as a well-developed ghost with small and adult modes, and includes the ghost among the featured tournament entries."
+        }
+      ]
     }
   ]
 }
