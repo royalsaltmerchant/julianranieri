@@ -52,11 +52,13 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* Header ----------------------------------------------------------------- */
 .topbar {
+  /* Let the logo blend with the page texture, beyond this header's layer. */
+  z-index: auto;
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.6rem var(--pad);
+  padding: .5rem var(--pad);
   border-bottom: 1px solid var(--line);
 }
 
@@ -107,6 +109,35 @@ h1 {
   line-height: 0.84;
   letter-spacing: -0.045em;
   text-transform: uppercase;
+}
+
+.header-brand {
+  display: block;
+  width: 108px;
+  height: 64px;
+  overflow: hidden;
+  flex-shrink: 0;
+  mix-blend-mode: screen;
+}
+
+.header-brand img {
+  width: 100%;
+  transform: translateY(-10px);
+}
+
+.demo-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: .7rem 1rem;
+  border: 1px solid var(--mint-faint);
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.demo-link:hover,
+.demo-link:focus-visible {
+  color: var(--mint);
+  border-color: var(--mint);
 }
 
 .lede {

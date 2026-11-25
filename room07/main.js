@@ -1,15 +1,17 @@
-// Bun Bun's companion box: three lines tied to page position.
+// Bun Bun's companion box: four lines tied to page position.
 (function () {
   var box = document.getElementById("bunny");
   var line = document.getElementById("bunny-line");
   var close = document.getElementById("bunny-close");
   var cast = document.getElementById("patients");
+  var screenshots = document.querySelector(".screenshots");
   var footer = document.querySelector(".footer");
-  if (!box || !line || !cast || !footer) return;
+  if (!box || !line || !cast || !screenshots || !footer) return;
 
   var LINES = [
     "Oh, you're here. Good. Help me get her out of this place.",
     "That's everyone who's still here. Don't get attached.",
+    "Go on, have a look. She can't get into trouble in a screenshot.",
     "You've seen enough. Close the tab. They won't notice."
   ];
 
@@ -41,7 +43,8 @@
     var vh = window.innerHeight;
     var index = 0;
     if (cast.getBoundingClientRect().top < vh * 0.55) index = 1;
-    if (footer.getBoundingClientRect().top < vh * 0.9) index = 2;
+    if (screenshots.getBoundingClientRect().top < vh * 0.55) index = 2;
+    if (footer.getBoundingClientRect().top < vh * 0.9) index = 3;
     if (index === shown) return;
     shown = index;
     type(LINES[index]);
