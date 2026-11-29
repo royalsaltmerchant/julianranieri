@@ -4,7 +4,13 @@
       "slug": "sakura-and-unyuu",
       "name": "Sakura and Unyuu",
       "japanese_name": "さくら＆うにゅう",
-      "aliases": ["Nise-Haruna", "偽春菜", "Nin'i-tan", "任意たん", "さくらとも呼ばれるひと"],
+      "aliases": [
+        "Nise-Haruna",
+        "偽春菜",
+        "Nin'i-tan",
+        "任意たん",
+        "さくらとも呼ばれるひと"
+      ],
       "author": "黒衣鯖人",
       "author_romaji": "Kuroi Sabato",
       "artist": "saxyun",
@@ -12,7 +18,9 @@
       "first_release": "2000-05-25",
       "companion_added": "2000-09-15",
       "last_known_release": "2001-01-26",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "discontinued",
       "original_url": "",
       "current_url": "",
@@ -68,14 +76,21 @@
       "slug": "futaba-and-tadakichi",
       "name": "Futaba and Tadakichi-san",
       "japanese_name": "双葉＆ただきちさん",
-      "aliases": ["Futaba", "双葉", "Tadakichi", "ただきち"],
+      "aliases": [
+        "Futaba",
+        "双葉",
+        "Tadakichi",
+        "ただきち"
+      ],
       "author": "閑馬永空",
       "author_romaji": "Shizuma Eikū",
       "artist": "Unknown",
       "companion": "Tadakichi-san (ただきちさん)",
       "first_release": "2001-08-05",
       "last_known_release": "",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "unavailable",
       "original_url": "http://www.geocities.co.jp/Playtown-Bishop/7317/futaba.html",
       "current_url": "http://saihaihumijyumaho.blog.fc2.com/blog-entry-2.html",
@@ -125,14 +140,23 @@
       "slug": "naru-and-yuuka",
       "name": "Naru and Yuuka",
       "japanese_name": "奈留＆ゆうか",
-      "aliases": ["Naru", "奈留", "Yuuka", "ゆうか", "偽奈留"],
+      "aliases": [
+        "Naru",
+        "奈留",
+        "Yuuka",
+        "ゆうか",
+        "偽奈留"
+      ],
       "author": "楠見くれあ",
       "author_romaji": "Naoto Kusumi",
       "artist": "楠見くれあ",
       "companion": "Yuuka (ゆうか)",
       "first_release": "2001-01-21",
       "last_known_release": "2001-12-06",
-      "language": ["ja", "some de"],
+      "language": [
+        "ja",
+        "some de"
+      ],
       "status": "unavailable",
       "original_url": "http://www.try-net.or.jp/~cla/rein/etwas.html",
       "current_url": "",
@@ -182,13 +206,20 @@
       "slug": "mikage-sakura-and-unyuu",
       "name": "Mikage Sakura and Unyuu",
       "japanese_name": "御影さくら＆うにゅう",
-      "aliases": ["Mikage Sakura", "御影さくら", "Sakura", "さくら"],
+      "aliases": [
+        "Mikage Sakura",
+        "御影さくら",
+        "Sakura",
+        "さくら"
+      ],
       "author": "ls (Araya Kawakami)",
       "artist": "すか",
       "companion": "Unyuu (うにゅう)",
       "first_release": "2002-03-23",
       "last_known_release": "2002-06-22",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "http://usada.sakura.vg/",
       "current_url": "http://usada.sakura.vg/",
@@ -199,8 +230,14 @@
       "description": "The blue-haired Sakura redesign introduced as MATERIA-B's default shell in March 2002, accompanied by Unyuu. The original site still distributes the period 583 MATERIA package containing this default ghost.",
       "image_pair": {
         "paths": [
-          { "path": "/assets/ghosts/mikage-sakura/surface0000-transparent.png", "alt": "Official default shell surface of Mikage Sakura" },
-          { "path": "/assets/ghosts/mikage-sakura/surface0010-transparent.png", "alt": "Official default shell surface of Unyuu" }
+          {
+            "path": "/assets/ghosts/mikage-sakura/surface0000-transparent.png",
+            "alt": "Official default shell surface of Mikage Sakura"
+          },
+          {
+            "path": "/assets/ghosts/mikage-sakura/surface0010-transparent.png",
+            "alt": "Official default shell surface of Unyuu"
+          }
         ],
         "source_url": "http://usada.sakura.vg/contents/files/materia583.exe",
         "credit": "Default shell surfaces extracted from the official MATERIA period 583 package; transparent browser copies were made from the shell's red-key originals; installer not executed"
@@ -240,12 +277,17 @@
       "slug": "mayura",
       "name": "Mayura",
       "japanese_name": "まゆら",
-      "aliases": ["何か Wiz まゆら", "Nanika Wiz Mayura"],
+      "aliases": [
+        "何か Wiz まゆら",
+        "Nanika Wiz Mayura"
+      ],
       "author": "夢蛍",
       "author_romaji": "Mukei",
       "first_release": "2001-03-09",
       "last_known_release": "2002-03-09",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "http://mayura.client.jp/",
       "current_url": "https://suzuri.jp/junkers_high/digital_products/84470",
@@ -306,12 +348,17 @@
       "slug": "raychel",
       "name": "Raychel's Restaurant",
       "japanese_name": "れいちぇるのれすとらん～ねこのいるおみせ～",
-      "aliases": ["Raychel", "レイチェル"],
+      "aliases": [
+        "Raychel",
+        "レイチェル"
+      ],
       "author": "水無月 藍",
       "author_romaji": "",
       "first_release": "",
       "last_known_release": "2015-04-23",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "unknown",
       "original_url": "",
       "current_url": "https://www.vector.co.jp/soft/win95/amuse/se485270.html",
@@ -354,14 +401,21 @@
       "slug": "seriko",
       "name": "Seriko",
       "japanese_name": "せりこ",
-      "aliases": ["Seriko 4", "せりこ4", "Maruchii", "まるちぃ"],
+      "aliases": [
+        "Seriko 4",
+        "せりこ4",
+        "Maruchii",
+        "まるちぃ"
+      ],
       "author": "MIY",
       "author_romaji": "MIY",
       "artist": "MIY",
       "companion": "Maruchii (まるちい; also written まるちぃ)",
       "first_release": "2000-12-20",
       "last_known_release": "2004-06-20",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "archived",
       "original_url": "http://es.kdn.jp/",
       "current_url": "",
@@ -419,13 +473,23 @@
       "slug": "taromati-kikka-and-towa",
       "name": "Taromati - Kikka and Towa",
       "japanese_name": "Taromati（橘花＆斗和）",
-      "aliases": ["Taromati", "Taromati2", "Kikka", "KiKKa", "橘花", "Towa", "斗和"],
+      "aliases": [
+        "Taromati",
+        "Taromati2",
+        "Kikka",
+        "KiKKa",
+        "橘花",
+        "Towa",
+        "斗和"
+      ],
       "author": "8",
       "artist": "8",
       "companion": "Towa (斗和, とわ)",
       "first_release": "2003-11-10",
       "last_known_release": "2007-07-21",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "",
       "current_url": "http://unvollendet.web.fc2.com/ukagaka/ukagaka.htm",
@@ -491,14 +555,20 @@
       "slug": "54",
       "name": "54",
       "japanese_name": "５４",
-      "aliases": ["Ghost 54", "ゴースト54", ">>54"],
+      "aliases": [
+        "Ghost 54",
+        "ゴースト54",
+        ">>54"
+      ],
       "author": "とわ",
       "author_romaji": "Towa",
       "artist": "D4 北野チェき (original ASCII art); みやま / MIY (bundled color shell)",
       "companion": "540 (internal companion name; role undocumented)",
       "first_release": "2002-03-05",
       "last_known_release": "2012-05-13",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "archived",
       "original_url": "http://priest.so.land.to/54_/54.html",
       "current_url": "",
@@ -572,14 +642,22 @@
       "slug": "the-toxic-waltz",
       "name": "THE TOXIC WALTZ",
       "japanese_name": "毒子 THE TOXIC WALTZ",
-      "aliases": ["Busuko", "Doku-ko", "毒子", "Honeyuu", "ほねゅう"],
+      "aliases": [
+        "Busuko",
+        "Doku-ko",
+        "毒子",
+        "Honeyuu",
+        "ほねゅう"
+      ],
       "author": "wat / わた臓",
       "author_romaji": "wat",
       "artist": "wat / わた臓",
       "companion": "Honeyuu (ほねゅう)",
       "first_release": "2001",
       "last_known_release": "2010-03-23",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "archived",
       "original_url": "http://rottenheaven.at.infoseek.co.jp/",
       "current_url": "",
@@ -644,14 +722,20 @@
       "slug": "mika",
       "name": "Mika",
       "japanese_name": "深果",
-      "aliases": ["みか。", "みか。in Asymmetry Epilogue", "Mika in Asymmetry Epilogue"],
+      "aliases": [
+        "みか。",
+        "みか。in Asymmetry Epilogue",
+        "Mika in Asymmetry Epilogue"
+      ],
       "author": "河合真絵",
       "author_romaji": "KawaiMae",
       "artist": "河合真絵 / KawaiMae",
       "companion": "Naoko (直子)",
       "first_release": "2001-05-30",
       "last_known_release": "2004-04-26",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "http://www.mapletown.net/~maekawa/",
       "current_url": "https://efasus.sakura.tv/ukagaka_works.html",
@@ -695,14 +779,19 @@
       "slug": "kayu",
       "name": "Kayu",
       "japanese_name": "佳由",
-      "aliases": ["Nomiya Kayu", "野宮 佳由"],
+      "aliases": [
+        "Nomiya Kayu",
+        "野宮 佳由"
+      ],
       "author": "河合真絵",
       "author_romaji": "KawaiMae",
       "artist": "河合真絵 / KawaiMae",
       "companion": "Fuu (ふぅ)",
       "first_release": "2003-12-30",
       "last_known_release": "September 2005",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "http://www.mapletown.net/~maekawa/",
       "current_url": "https://efasus.sakura.tv/ukagaka_works.html",
@@ -746,14 +835,21 @@
       "slug": "kimuraya-anko",
       "name": "Kimuraya Anko",
       "japanese_name": "木村屋安子",
-      "aliases": ["Anko Kimuraya", "安子さん", "Chizuru-san", "千鶴さん"],
+      "aliases": [
+        "Anko Kimuraya",
+        "安子さん",
+        "Chizuru-san",
+        "千鶴さん"
+      ],
       "author": "川たん14歳",
       "author_romaji": "Ganges River",
       "artist": "川たん14歳 / Ganges River",
       "companion": "Giko (ギコ)",
       "first_release": "by 2001-07-12",
       "last_known_release": "2002",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "archived",
       "original_url": "http://www.ops.dti.ne.jp/~nagare/",
       "current_url": "",
@@ -812,14 +908,23 @@
       "slug": "sora-and-aryuu",
       "name": "Sora and Aryuu-sensei",
       "japanese_name": "空とあるゅう先生",
-      "aliases": ["Aoi Sora", "蒼井空", "Kuu", "クー", "Aryuu", "あるゅう"],
+      "aliases": [
+        "Aoi Sora",
+        "蒼井空",
+        "Kuu",
+        "クー",
+        "Aryuu",
+        "あるゅう"
+      ],
       "author": "観城はるか",
       "author_romaji": "Haruka Misiro",
       "artist": "観城はるか / Haruka Misiro",
       "companion": "Aryuu-sensei (あるゅう先生)",
       "first_release": "2002-12-08",
       "last_known_release": "September 2010",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "https://himaoka.sakura.ne.jp/",
       "current_url": "https://himaoka.sakura.ne.jp/nanika.htm",
@@ -871,14 +976,20 @@
       "slug": "sagiri-and-tama",
       "name": "Sagiri and Tama",
       "japanese_name": "砂霧＆タマ",
-      "aliases": ["Kirishima Sagiri", "霧島 砂霧", "Sagiri & Tama"],
+      "aliases": [
+        "Kirishima Sagiri",
+        "霧島 砂霧",
+        "Sagiri & Tama"
+      ],
       "author": "ボトル猫＠774447",
       "author_romaji": "Bottle Cat / 774447",
       "artist": "ボトル猫＠774447 / Bottle Cat",
       "companion": "Tama (タマ)",
       "first_release": "2005-06-30",
       "last_known_release": "2021-08-03",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "available",
       "original_url": "http://catbottle.sakura.ne.jp/",
       "current_url": "https://catbottle.sakura.ne.jp/sagiri.html",
@@ -922,14 +1033,20 @@
       "slug": "beeta",
       "name": "Beeta",
       "japanese_name": "β",
-      "aliases": ["Beta", "β with Unyuu G", "βwithうにゅうＧ"],
+      "aliases": [
+        "Beta",
+        "β with Unyuu G",
+        "βwithうにゅうＧ"
+      ],
       "author": "龍馬",
       "author_romaji": "Ryo-ma",
       "artist": "WSplus; based on β-RC2 by つくりものじ",
       "companion": "Unyuu G (うにゅうＧ)",
       "first_release": "2001-09-25",
       "last_known_release": "2002-03-29",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "preserved",
       "original_url": "http://www.geocities.co.jp/Playtown-Yoyo/5981/",
       "current_url": "",
@@ -981,14 +1098,21 @@
       "slug": "suzuri-and-maguni",
       "name": "Suzuri and Maguni",
       "japanese_name": "涼璃とまぐに",
-      "aliases": ["涼璃", "すずり", "Maguni", "まぐに"],
+      "aliases": [
+        "涼璃",
+        "すずり",
+        "Maguni",
+        "まぐに"
+      ],
       "author": "ドモン",
       "author_romaji": "Domon",
       "artist": "kaji (かじ)",
       "companion": "Maguni (まぐに)",
       "first_release": "by 2002-01-26",
       "last_known_release": "",
-      "language": ["ja"],
+      "language": [
+        "ja"
+      ],
       "status": "archived",
       "original_url": "http://kasokeku.cool.ne.jp/",
       "current_url": "",
@@ -1135,6 +1259,220 @@
           "type": "contemporary_report",
           "archived": false,
           "notes": "Describes Mimi and Damian-sama as a well-developed ghost with small and adult modes, and includes the ghost among the featured tournament entries."
+        }
+      ]
+    },
+    {
+      "slug": "wakaba-and-tadayoshi",
+      "name": "Wakaba and Tadayoshi-san",
+      "japanese_name": "若葉＆ただよしさん",
+      "aliases": [
+        "Wakaba",
+        "若葉",
+        "Tadayoshi-san",
+        "ただよしさん"
+      ],
+      "author": "はぁぶ",
+      "author_romaji": "Haab",
+      "artist": "Unknown",
+      "companion": "Tadayoshi-san (ただよしさん)",
+      "first_release": "by 2002-06-24",
+      "last_known_release": "",
+      "language": [
+        "ja"
+      ],
+      "status": "unavailable",
+      "original_url": "http://www.stegomers.com/herb/",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20041204164757/http://www.stegomers.com/herb/atoti.html",
+      "download_status": "The archived creator page lists a Wakaba NAR, but the 2011 Wayback capture is a hosting block page rather than the package. Redistribution terms are unknown, so no download is listed.",
+      "shiori": "Unknown",
+      "technical_context": "A limited edition appeared during the 2002 tournament support period. A contemporary review dated 2002-06-24 says formal publication was planned for June 25, reports a public release through Ghost Completion Committee on June 26, and later notes Nathy’s development handoff before Haab’s creator-site release in November.",
+      "description": "Wakaba and her piglike companion, Tadayoshi-san, were presented as a polite counterpart to Futaba and Tadakichi-san. A June 2002 review describes Wakaba as well-brought-up and notes her admiration for Hiyama.",
+      "image": {
+        "path": "/assets/ghosts/wakaba-and-tadayoshi/wakaba.jpg",
+        "alt": "Wakaba in a red cape standing beside the piglike Tadayoshi-san",
+        "source_url": "https://web.archive.org/web/20041217205046id_/http://www.stegomers.com/herb/cg/wakaba.jpg",
+        "credit": "Creator-site artwork preserved in the archived Herbal.laboratory site; artist attribution was not found in the sources checked"
+      },
+      "sources": [
+        {
+          "url": "https://tuguna.info/2002/06/24notes-17/",
+          "title": "2002/06/24 Ukagaka ghost review, part 1",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Names Wakaba and Tadayoshi-san, describes the pair, and identifies はぁぶ as developer. It says a limited edition was available for one day during tournament support, announces a June 25 formal release, then records public release by Ghost Completion Committee on June 26, a development handoff to Nathy, and a creator-site release in November. The artist field is blank."
+        },
+        {
+          "url": "https://web.archive.org/web/20041204164757/http://www.stegomers.com/herb/atoti.html",
+          "title": "Herbal.laboratory archived creator site",
+          "type": "archived_original",
+          "archived": true,
+          "notes": "The creator’s site remains page names 若葉とただよしさん, lists a NAR download link, and mentions the へちょい若葉 shell and an earlier shell."
+        },
+        {
+          "url": "https://web.archive.org/web/20041217205046id_/http://www.stegomers.com/herb/cg/wakaba.jpg",
+          "title": "Wakaba and Tadayoshi-san creator-site artwork",
+          "type": "archived_original_artwork",
+          "archived": true,
+          "notes": "Creator-site image preserved in a December 2004 Wayback capture."
+        },
+        {
+          "url": "https://m-p.sakura.ne.jp/haruna/list-4.html",
+          "title": "Historical Ukagaka link directory",
+          "type": "historical_directory",
+          "archived": false,
+          "notes": "Lists Herbal.laboratory and its ghost 若葉 & ただよしさん."
+        }
+      ]
+    },
+    {
+      "slug": "akira",
+      "name": "Akira",
+      "japanese_name": "晶",
+      "aliases": [
+        "晶",
+        "Akira",
+        "a_killer (early install-folder name)",
+        "a-killer (related successor / later name)"
+      ],
+      "author": "泗水 叶耶",
+      "author_romaji": "Sisui Kyouya",
+      "artist": "うめきち (free-shell artist)",
+      "companion": "Blue companion; name not documented",
+      "first_release": "2002-01-31",
+      "last_known_release": "2002-11-04",
+      "language": [
+        "ja"
+      ],
+      "status": "unavailable",
+      "original_url": "https://www5e.biglobe.ne.jp/~sisui/",
+      "current_url": "",
+      "archive_url": "https://www5e.biglobe.ne.jp/~sisui/diary-logs/month-2002-02.html",
+      "download_status": "The creator records several Akira NAR releases, including akira020203.nar and akira020216.nar. No usable package or redistribution permission was located, so this page has no download button.",
+      "shiori": "里々 (Satori)",
+      "technical_context": "The creator announced Akira (晶) on 2002-01-31 as akira020201.nar. The February 2 package changed its install folder from akira to a_killer; the February 3 formal version was akira020203.nar, with two additional facial expressions. A June diary describes a smarter restart under the name Akira, while the July diary explains that the creator then moved on to a-killer as a distinct, more fully conceived ghost. On November 4 the creator released an a-killer final version with BABEL features removed and called it Akira. The names therefore mark a closely related but not perfectly continuous lineage.",
+      "description": "Akira (晶) was an early Japanese ghost by Sisui Kyouya, built around natural conversation and specialist otaku talk, including recommendations of books, games, and music. The creator used a free shell by うめきち; a contemporary description identifies Akira as a girl in hakama and glasses accompanied by a small blue creature.",
+      "sources": [
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/diary-logs/month-2002-02.html",
+          "title": "Creator diary archive, February 2002",
+          "type": "creator_diary",
+          "archived": false,
+          "notes": "Records Akira’s 2002-01-31 public release as akira020201.nar, the February 2 akira020202.nar with install-folder rename to a_killer, and the February 3 formal akira020203.nar with two added expressions. Also describes the ghost’s books/recommendations concept and credits no shell art to the ghost creator."
+        },
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/diary-logs/month-2002-06.html",
+          "title": "Creator diary archive, June 2002",
+          "type": "creator_diary",
+          "archived": false,
+          "notes": "Describes a June 9 restart as a slightly smarter Akira, and says a shell in a recent UNN group illustration might be Akira but the identification is uncertain; the missing antenna is noted."
+        },
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/diary-logs/month-2002-07.html",
+          "title": "Creator diary archive, July 2002",
+          "type": "creator_diary",
+          "archived": false,
+          "notes": "The creator says Akira was inspired by a free shell うめきち was considering, describes the girl in hakama and glasses with a blue creature, and distinguishes the later a-killer as a separate, more developed project."
+        },
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/diary-logs/month-2002-10.html",
+          "title": "Creator diary archive, October 2002",
+          "type": "creator_diary",
+          "archived": false,
+          "notes": "Calls the shell うめきち’s free shell (晶シェル); records the creator’s private modifications and plans to rebuild Akira, but does not provide verifiable art for reuse."
+        },
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/diary-logs/month-2002-11.html",
+          "title": "Creator diary archive, November 2002",
+          "type": "creator_diary",
+          "archived": false,
+          "notes": "The creator’s November 4 note announces an a-killer final package, removes the BABEL features, and says it has been made into 晶."
+        },
+        {
+          "url": "https://www5e.biglobe.ne.jp/~sisui/info.html",
+          "title": "The Indoor Life with the cat - site information",
+          "type": "creator_site",
+          "archived": false,
+          "notes": "Lists the site administrator as 泗水 叶耶 and states that site materials other than the banner are not to be reproduced without permission. No package redistribution permission is established."
+        },
+        {
+          "url": "https://m-p.sakura.ne.jp/haruna/list-4.html",
+          "title": "Historical Ukagaka link directory",
+          "type": "historical_directory",
+          "archived": false,
+          "notes": "Lists Blank of LIFE with separate entries for ghosts 晶 and a-killer, supporting the distinction between the projects."
+        }
+      ]
+    },
+    {
+      "slug": "nekoko-and-shota-rx",
+      "name": "Nekoko and Shota RX",
+      "japanese_name": "ねこことショータＲＸ",
+      "aliases": [
+        "ねこことショータ",
+        "Nekoko and Shota",
+        "ねこことショータEX (separate base release)",
+        "猫任意 (earlier shell identity)"
+      ],
+      "author": "松本信男 (as ショータ)",
+      "artist": "皆月 鈴 (RX master shell)",
+      "companion": "Shota (ショータ)",
+      "first_release": "2002-05-04 (RX 2.00)",
+      "last_known_release": "2016-02-09 (RX 2.23b)",
+      "language": [
+        "ja"
+      ],
+      "status": "archived",
+      "original_url": "http://nekosho.la.coocan.jp/",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20250915094415/http://nekosho.la.coocan.jp/",
+      "download_status": "The creator's site lists RX 2.23b, dated 2016-02-09; the Wayback Machine preserves the creator-linked NAR. The index links to that archived package and does not mirror it.",
+      "shiori": "華和梨 (Kawari) with OpenKEEPS",
+      "technical_context": "RX 2.00 is dated 2002-05-04 in the included readme. RX is a modified OpenKEEPS version of Nekoko and Shota EX, originally made by 桂木傑; the RX readme says its creation and distribution were made with Katsuragi's permission. RX was made by 松本信男 (ショータ), with help from みぃや. The RX master shell is credited to 皆月 鈴. The EX master shell by ￠お小夜 is a separate earlier design; the creator later offered an EX-shell set for RX after obtaining Osayo's permission.",
+      "description": "Nekoko, an outgoing cat-eared girl, and her timid twin younger brother Shota appear in a conversational ghost descended from the early Cat-Haruna shell. The RX edition reworks the earlier Nekoko and Shota EX ghost for OpenKEEPS and uses a separate master shell by 皆月 鈴.",
+      "image": {
+        "path": "/assets/ghosts/nekoko-and-shota-rx/thumbnail.png",
+        "alt": "Nekoko and Shota in blue-haired cat-ear shells on the RX package thumbnail",
+        "source_url": "https://web.archive.org/web/20181028214610id_/http://nekosho.la.coocan.jp/data/nekoshoRX223b.nar",
+        "credit": "Preview thumbnail from the creator-distributed RX 2.23b NAR, preserved by the Wayback Machine; the package credits the RX master shell to 皆月 鈴."
+      },
+      "download": {
+        "heading": "Archived original package",
+        "url": "https://web.archive.org/web/20181028214610id_/http://nekosho.la.coocan.jp/data/nekoshoRX223b.nar",
+        "filename": "nekoshoRX223b.nar",
+        "bytes": 2172454,
+        "sha256": "A226AA17D64DDBD95CF813C43BFDE3FC83B722A50A742CD527428952B1A45470",
+        "notes": "Creator-distributed RX 2.23b NAR preserved by the Wayback Machine. The package includes legacy components and depends on a compatible Ukagaka baseware; treat it as historical software. The index links to the archive and does not mirror the package."
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20250915094415/http://nekosho.la.coocan.jp/",
+          "title": "Archived NYANee! creator site",
+          "type": "archived_creator_site",
+          "archived": true,
+          "notes": "The creator's page identifies ねこことショータ as the site ghost and links RX 2.23b, dated 2016-02-09, plus the authorized EX shell set. It identifies 松本信男 as site administrator and notes that ￠お小夜 gave permission for the EX shell set's use with RX."
+        },
+        {
+          "url": "https://web.archive.org/web/20181028214610id_/http://nekosho.la.coocan.jp/data/nekoshoRX223b.nar",
+          "title": "Nekoko and Shota RX 2.23b NAR",
+          "type": "archived_original_package",
+          "archived": true,
+          "notes": "The included readme dates RX 2.00 to 2002-05-04; names the RX creator as 松本信男 (ショータ), notes みぃや's help, credits the master shell to 皆月 鈴, and records updates through 2.23 on 2007-02-27. It includes the EX test-release readme by 桂木傑 and says RX production/distribution was made with Katsuragi's permission."
+        },
+        {
+          "url": "https://tuguna.info/2002/06/24notes-17/",
+          "title": "2002/06/24 Ukagaka ghost review, part 1",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Names Nekoko and Shota, describes the pair as an outgoing girl and her timid twin younger brother, and traces the shell from Cat-Haruna to Nekoko and Shota and then RX. It credits みぃや as developer and saxyun as the original artwork credit for the earlier shell lineage."
+        },
+        {
+          "url": "https://www.wdic.org/w/MOE/%E3%81%AD%E3%81%93%E3%81%93",
+          "title": "ねここ - 通信用語の基礎知識",
+          "type": "secondary_reference",
+          "archived": false,
+          "notes": "Distinguishes the EX and RX versions, notes their different shell artists (￠お小夜 and 皆月鈴), and describes Nekoko's historical identity as a shell shown during ghost switching."
         }
       ]
     }
