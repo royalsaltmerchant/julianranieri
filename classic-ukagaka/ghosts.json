@@ -1475,6 +1475,192 @@
           "notes": "Distinguishes the EX and RX versions, notes their different shell artists (￠お小夜 and 皆月鈴), and describes Nekoko's historical identity as a shell shown during ghost switching."
         }
       ]
+    },
+    {
+      "slug": "the-somberlain",
+      "name": "THE SOMBERLAIN",
+      "japanese_name": "サンバーレイン",
+      "aliases": [
+        "サンバー姉さん"
+      ],
+      "author": "てんまそ",
+      "author_romaji": "Tenmaso",
+      "artist": "Unknown",
+      "companion": "かぼきちさん (also called うにゅういん)",
+      "first_release": "by 2002-06-24",
+      "last_known_release": "",
+      "language": [
+        "ja"
+      ],
+      "status": "archived",
+      "original_url": "http://tcyy.hp.infoseek.co.jp/somber.html",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20090126072500/http://tcyy.hp.infoseek.co.jp/somber.html",
+      "download_status": "A 2009 archived distributor page preserves the original somberlain.nar and says the ghost was made by てんまそ and distributed by 耶蘇 (Yaso). The package is linked from the Wayback Machine and is not mirrored here.",
+      "shiori": "華和梨 (Kawari)",
+      "technical_context": "The archived distributor page lists MATERIA, SSP, and CROW as compatible baseware and 華和梨 as SHIORI. The NAR names the ghost THE SOMBERLAIN, the shell character サンバーレイン, and the companion かぼきちさん. Its shell descriptor names the shell Falling Higher and carries the craftman field maso. The distributor page says there are no further updates.",
+      "description": "サンバーレイン is an eternal 24-year-old woman metalhead, accompanied by かぼきちさん, also called うにゅういん. A contemporary 2002 review describes its cute appearance alongside heavy-metal references and sharp-tongued humor.",
+      "image_pair": {
+        "paths": [
+          {
+            "path": "/assets/ghosts/the-somberlain/surface0.png",
+            "alt": "サンバーレイン in her Falling Higher shell, shown in a white blouse with lavender trim"
+          },
+          {
+            "path": "/assets/ghosts/the-somberlain/surface10.png",
+            "alt": "かぼきちさん, a small pumpkin-like companion"
+          }
+        ],
+        "chroma_key": "#36d800",
+        "source_url": "https://web.archive.org/web/20090129100158id_/http://tcyy.hp.infoseek.co.jp/somberlain.nar",
+        "credit": "Shell surfaces extracted from the archived distributor NAR; its readme credits てんまそ as creator and its shell descriptor lists craftman=maso. The bright-green surface background is hidden for display."
+      },
+      "download": {
+        "heading": "Archived original package",
+        "url": "https://web.archive.org/web/20090129100158id_/http://tcyy.hp.infoseek.co.jp/somberlain.nar",
+        "filename": "somberlain.nar",
+        "bytes": 2534880,
+        "sha256": "20FA1C9DD1B5C16D15462F8399D8FA2613FB43B0EFDA20E601D1C4A6A8755509",
+        "notes": "Third-party distributor page preserved by the Wayback Machine. The package passed ZIP integrity checks. It is a legacy Japanese-language ghost with historical SHIORI and baseware dependencies; use a compatible baseware and treat it as historical software. The index links to the archive and does not mirror the package."
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20090126072500/http://tcyy.hp.infoseek.co.jp/somber.html",
+          "title": "Archived distributor page for THE SOMBERLAIN",
+          "type": "archived_original_distribution",
+          "archived": true,
+          "notes": "The preserved page identifies サンバーレイン, describes her as an eternal 24-year-old woman metalhead with かぼきちさん/うにゅういん, provides a screenshot, links somberlain.nar (2.5 MB), names MATERIA/SSP/CROW and 華和梨, says updates ended, and states Tenmaso created the ghost and Yaso distributed it."
+        },
+        {
+          "url": "https://web.archive.org/web/20090129100158id_/http://tcyy.hp.infoseek.co.jp/somberlain.nar",
+          "title": "THE SOMBERLAIN NAR",
+          "type": "archived_original_package",
+          "archived": true,
+          "notes": "The 2,534,880-byte package passed ZIP integrity checks. Its readme repeats that Tenmaso made the ghost and Yaso distributed it, says “なんでも自由” (broadly, anything is free), and requests use at one’s own responsibility. Ghost and shell descript files provide the character names, shell name Falling Higher, and craftman=maso."
+        },
+        {
+          "url": "https://tuguna.info/2002/06/24notes-17/",
+          "title": "2002/06/24 Ukagaka ghost review, part 1",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Contemporary review lists THE SOMBERLAIN at rank 26, calls the characters サンバー姉さん and かぼきちさん/うにゅういん, describes the metal references and sharp-tongued humor, and credits てんまそ."
+        }
+      ]
+    },
+    {
+      "slug": "ruuka-and-bamora",
+      "name": "Ruuka and Bamora",
+      "japanese_name": "るうかとばもら",
+      "aliases": [],
+      "author": "高野かる太",
+      "author_romaji": "",
+      "artist": "高野かる太 (review credits developer and artist)",
+      "companion": "Bamora (ばもら), modeled on the 2002 FIFA World Cup official ball",
+      "first_release": "by 2002-06-16 (archived creator page)",
+      "last_known_release": "2002-07-02 (development ended)",
+      "language": [
+        "ja"
+      ],
+      "status": "discontinued",
+      "original_url": "http://www.geocities.co.jp/Playtown-Dice/2593/ghost01.htm",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20020616093902/http://www.geocities.co.jp/Playtown-Dice/2593/ghost01.htm?06070221",
+      "download_status": "The archived creator page lists ruca2002_v1.00.zip (578 KB), but the package file was not captured by the Wayback Machine. Exact-filename searches did not locate a surviving copy, and no standalone NAR was found.",
+      "shiori": "里々 (Satori)",
+      "technical_context": "The archived creator page calls this a soccer-themed ghost, says the main body is obtained from うさださくら, and credits 里々 as SHIORI. It says the AI-graph background art was drawn by いぬさん. The contemporary review credits 高野かる太 for developer and artist and records development ending on 2002-07-02.",
+      "description": "Rūka wears Japan’s national-team uniform, while Bamora is modeled on the 2002 World Cup ball. Their conversations are almost entirely about soccer. A contemporary reviewer praised their cute gestures and called them a fun way to follow the tournament.",
+      "image": {
+        "path": "/assets/ghosts/ruuka-and-bamora/29_ruuka.jpg",
+        "alt": "Rūka wearing Japan’s blue soccer uniform beside Bamora, a small anthropomorphic soccer ball",
+        "source_url": "https://web.archive.org/web/20261029061106id_/http://tuguna.info/notes/2002/image/29_ruuka.jpg",
+        "credit": "Contemporary review illustration linked from the 2002 ghost review; its credit table names 高野かる太 for developer and artist."
+      },
+      "sources": [
+        {
+          "url": "https://web.archive.org/web/20020616093902/http://www.geocities.co.jp/Playtown-Dice/2593/ghost01.htm?06070221",
+          "title": "Archived creator page for るうかとばもら",
+          "type": "archived_original",
+          "archived": true,
+          "notes": "The page calls the ghost soccer-themed, says Rūka wears Japan’s uniform and Bamora is based on the World Cup official ball, lists a 578 KB ZIP download, identifies うさださくら as the source of its body, credits 里々 as SHIORI, and credits the AI-graph background art to いぬさん. The ZIP itself was not captured."
+        },
+        {
+          "url": "https://tuguna.info/2002/06/24notes-17/",
+          "title": "2002/06/24 Ukagaka ghost review, part 1",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Ranks the ghost 29th, describes the soccer-themed pair and cute gestures, names 高野かる太 as developer and artist, and records that development ended on 2002-07-02."
+        },
+        {
+          "url": "https://web.archive.org/web/20261029061106id_/http://tuguna.info/notes/2002/image/29_ruuka.jpg",
+          "title": "Contemporary review illustration of Ruuka and Bamora",
+          "type": "contemporary_artwork",
+          "archived": true,
+          "notes": "Standalone 200 × 300 image linked from the contemporary review; shows Rūka in a Japan soccer shirt beside Bamora."
+        }
+      ]
+    },
+    {
+      "slug": "alice-and-nuinosuke",
+      "name": "Alice and Nuinosuke",
+      "japanese_name": "ありす＆縫之介",
+      "aliases": [
+        "Alice in desktopland",
+        "ありす＆縫之介 3rd style"
+      ],
+      "author": "小野秀一。",
+      "author_romaji": "Shuichi Ono",
+      "artist": "小野秀一。 (creator and artist, per the contemporary review)",
+      "companion": "縫之介 (Nuinosuke), an animated teddy bear",
+      "first_release": "by 2002-05-10 (creator page documents v1.13 update)",
+      "last_known_release": "2006-09-06 (creator page records the 3rd Style archive update)",
+      "language": [
+        "ja"
+      ],
+      "status": "archived",
+      "original_url": "http://mac.gn.to/",
+      "current_url": "",
+      "archive_url": "https://web.archive.org/web/20071214064245/http://mac.gn.to/",
+      "download_status": "The creator-linked alice3rd.nar remains hosted at the original host. The creator’s archived terms prohibit mirroring and request no direct links to files or ghost distribution pages, so this index does not link to or mirror the package. Visit the creator’s homepage.",
+      "shiori": "",
+      "technical_context": "The creator’s 2002 page lists an Alice v1.13 ZIP for Nise Ringo/MATERIA, updated 2002-05-10, and a Mac OpenKEEPS .sit version updated 2002-05-29. A later creator page calls the ghost Alice in desktopland, labels it 3rd Style v1.11, and records archive and network updates on 2006-09-06 and 2006-09-21. Its readme says archive redistribution is not allowed and asks that sites link to the creator homepage rather than directly to files or the distribution page.",
+      "description": "Alice is an iMac-using high-school student who loves clothes, fashion, and cake. Her companion is Nuinosuke, a moving teddy bear who can talk. A later creator page describes the pair wandering into the desktop world as Alice in desktopland.",
+      "image_pair": {
+        "paths": [
+          {
+            "path": "/assets/ghosts/alice-and-nuinosuke/alice3_0.gif",
+            "alt": "Alice in her later third-style Gothic Lolita shell, wearing a black dress and top hat"
+          },
+          {
+            "path": "/assets/ghosts/alice-and-nuinosuke/alice3_10.gif",
+            "alt": "Nuinosuke, Alice’s animated teddy-bear companion, wearing a collar and chains"
+          }
+        ],
+        "source_url": "http://mac.gn.to/",
+        "credit": "Later third-style shell images from the creator’s archived Alice page, shown for this ghost introduction under the creator’s stated exception. The contemporary review credits 小野秀一 as developer and artist."
+      },
+      "sources": [
+        {
+          "url": "http://mac.gn.to/",
+          "title": "Creator homepage",
+          "type": "creator_site",
+          "archived": false,
+          "notes": "The creator’s site is the requested link destination for introductions. Its archived Alice pages document the character, release history, shell images, and creator-hosted NAR; its terms prohibit mirroring and ask readers not to deep-link directly to files or the ghost distribution page."
+        },
+        {
+          "url": "https://web.archive.org/web/20071214064245/http://mac.gn.to/",
+          "title": "Archived creator homepage",
+          "type": "archived_creator_homepage",
+          "archived": true,
+          "notes": "Archived homepage for the creator’s site and requested link destination. Detailed Alice release records and terms are linked from within the archived site."
+        },
+        {
+          "url": "https://tuguna.info/2002/06/24notes-17/",
+          "title": "2002/06/24 Ukagaka ghost review, part 1",
+          "type": "contemporary_review",
+          "archived": false,
+          "notes": "Ranks ありす＆縫之介 27th; describes Alice’s Gothic Lolita clothing, her talking teddy-bear companion, and her fondness for iMacs, clothes, and cake. The review credits 小野秀一。 as developer and artist."
+        }
+      ]
     }
   ]
 }
