@@ -131,6 +131,7 @@
       <p>One detail that caught my interest was “Shiteoku,” a phrase that leads back to the magazine culture of the early ’90s. The <a href="https://www.aabmg.com/sougou/c/naniwa.html">ALL ABOUT ベーマガ reference site</a> traces its first appearance to the February 1992 issue of <em>Micom BASIC Magazine</em>, in the “Naniwa Tsūshin” column. The examples give it the feeling of a small, oddly specific inconvenience: too petty to be a real disaster, but unpleasant enough to leave you thinking, “Well, I guess that happened.” Readers sent in their own “Shiteoku” experiences and even rated them on a scale of ten. Finding that little shared joke behind Mayura’s dialogue made the culture she came from feel much more tangible to me.</p>
       <p>Mayura’s dialogue is full of puns, in-jokes, and references rooted in Japanese gaming and computer culture. Some depend on wordplay or background knowledge that an English translation can’t easily carry across. We may miss the joke as English-speaking readers, and some translated lines may still seem strange or confusing. The translation can also miss a reference or get its meaning wrong.</p>
       <p>My hope is to give the people who still love Mayura a better experience in English, with more of her personality and interests coming through, and help new Ukagaka fans discover why she still has a place on people’s desktops all these years later.</p>
+      <p>Curious what else I build? <a id="mayura-other-projects" href="/software.html">See my other software projects</a>.</p>
     </section>
 
     <section class="notice" aria-label="Permission and responsibility">
@@ -148,6 +149,14 @@
     <p>Found an issue or want to help? <a href="mailto:jumpingafterrain@gmail.com">jumpingafterrain@gmail.com</a></p>
   </footer>
   <script>
+    document.getElementById('mayura-other-projects')?.addEventListener('click', () => {
+      if (typeof window.gtag !== 'function') return;
+      window.gtag('event', 'mayura_project_click', {
+        source_path: '/mayura-en/',
+        destination_path: '/software.html'
+      });
+    });
+
     (() => {
       const surfaces = document.querySelectorAll("[data-surfaces]");
       const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
